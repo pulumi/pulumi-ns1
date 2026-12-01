@@ -251,6 +251,14 @@ namespace Pulumi.Ns1
         public Output<ImmutableArray<Outputs.RecordRegion>> Regions { get; private set; } = null!;
 
         [Output("shortAnswers")]
+        [Obsolete(@"short_answers will be deprecated in a future release.
+It is suggested to migrate to a regular ""answers"" block. Using Terraform 0.12+, a similar convenience to ""ShortAnswers"" can be achieved with dynamic blocks:
+  dynamic ""answers"" {
+    ForEach = [""4.4.4.4"", ""5.5.5.5""]
+    content {
+      answer  = answers.value
+    }
+  }")]
         public Output<ImmutableArray<string>> ShortAnswers { get; private set; } = null!;
 
         /// <summary>

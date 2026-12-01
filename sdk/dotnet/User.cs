@@ -108,6 +108,7 @@ namespace Pulumi.Ns1
         /// No longer in use.
         /// </summary>
         [Output("accountManagePlan")]
+        [Obsolete(@"obsolete, should no longer be used")]
         public Output<bool?> AccountManagePlan { get; private set; } = null!;
 
         /// <summary>
@@ -270,6 +271,7 @@ namespace Pulumi.Ns1
         /// Whether or not to notify the user of specified events. Only `Billing` is available currently.
         /// </summary>
         [Output("notify")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release; create account usage alerts instead.")]
         public Output<ImmutableDictionary<string, string>> Notify { get; private set; } = null!;
 
         /// <summary>
@@ -376,6 +378,7 @@ namespace Pulumi.Ns1
         /// No longer in use.
         /// </summary>
         [Input("accountManagePlan")]
+        [Obsolete(@"obsolete, should no longer be used")]
         public Input<bool>? AccountManagePlan { get; set; }
 
         /// <summary>
@@ -649,6 +652,7 @@ namespace Pulumi.Ns1
         /// No longer in use.
         /// </summary>
         [Input("accountManagePlan")]
+        [Obsolete(@"obsolete, should no longer be used")]
         public Input<bool>? AccountManagePlan { get; set; }
 
         /// <summary>
