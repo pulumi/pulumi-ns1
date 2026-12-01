@@ -25,20 +25,13 @@ have the corresponding permissions set.
 Use the navigation to the left to read about the available resources.
 ## Example Usage
 
-{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
-{{% choosable language typescript %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: nodejs
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
+```bash
+pulumi config set ns1:apikey <ns1_apikey>
+pulumi config set ns1:rateLimitParallelism 60
 ```
 
+{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
+{{% choosable language typescript %}}
 ```typescript
 import * as pulumi from "@pulumi/pulumi";
 import * as ns1 from "@pulumi/ns1";
@@ -49,18 +42,6 @@ const foobar = new ns1.Zone("foobar", {});
 
 {{% /choosable %}}
 {{% choosable language python %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: python
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
-```
-
 ```python
 import pulumi
 import pulumi_ns1 as ns1
@@ -71,18 +52,6 @@ foobar = ns1.Zone("foobar")
 
 {{% /choosable %}}
 {{% choosable language csharp %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: dotnet
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
-```
-
 ```csharp
 using System.Collections.Generic;
 using System.Linq;
@@ -100,18 +69,6 @@ return await Deployment.RunAsync(() =>
 
 {{% /choosable %}}
 {{% choosable language go %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: go
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
-```
-
 ```go
 package main
 
@@ -135,18 +92,6 @@ func main() {
 {{% /choosable %}}
 {{% choosable language yaml %}}
 ```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: yaml
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
-```
-
-```yaml
 resources:
   # Create a new zone
   foobar:
@@ -155,18 +100,6 @@ resources:
 
 {{% /choosable %}}
 {{% choosable language java %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: java
-config:
-    ns1:apikey:
-        value: 'TODO: var.ns1_apikey'
-    ns1:rateLimitParallelism:
-        value: 60
-
-```
-
 ```java
 package generated_program;
 
