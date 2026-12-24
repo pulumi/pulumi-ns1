@@ -1611,15 +1611,15 @@ class ZoneSecondaryArgs:
 
 
 class GetMonitoringRegionsRegionArgsDict(TypedDict):
-    code: NotRequired[_builtins.str]
+    code: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     3-letter city code identifying the location of the monitor.
     """
-    name: NotRequired[_builtins.str]
+    name: NotRequired[pulumi.Input[Optional[_builtins.str]]]
     """
     City name identifying the location of the monitor.
     """
-    subnets: NotRequired[Sequence[_builtins.str]]
+    subnets: NotRequired[pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]]
     """
     A list of IPv4 and IPv6 subnets the monitor sources requests from.
     """
@@ -1627,13 +1627,13 @@ class GetMonitoringRegionsRegionArgsDict(TypedDict):
 @pulumi.input_type
 class GetMonitoringRegionsRegionArgs:
     def __init__(__self__, *,
-                 code: Optional[_builtins.str] = None,
-                 name: Optional[_builtins.str] = None,
-                 subnets: Optional[Sequence[_builtins.str]] = None):
+                 code: pulumi.Input[Optional[_builtins.str]] = None,
+                 name: pulumi.Input[Optional[_builtins.str]] = None,
+                 subnets: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None):
         """
-        :param _builtins.str code: 3-letter city code identifying the location of the monitor.
-        :param _builtins.str name: City name identifying the location of the monitor.
-        :param Sequence[_builtins.str] subnets: A list of IPv4 and IPv6 subnets the monitor sources requests from.
+        :param pulumi.Input[_builtins.str] code: 3-letter city code identifying the location of the monitor.
+        :param pulumi.Input[_builtins.str] name: City name identifying the location of the monitor.
+        :param pulumi.Input[Sequence[pulumi.Input[_builtins.str]]] subnets: A list of IPv4 and IPv6 subnets the monitor sources requests from.
         """
         if code is not None:
             pulumi.set(__self__, "code", code)
@@ -1644,38 +1644,38 @@ class GetMonitoringRegionsRegionArgs:
 
     @_builtins.property
     @pulumi.getter
-    def code(self) -> Optional[_builtins.str]:
+    def code(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         3-letter city code identifying the location of the monitor.
         """
         return pulumi.get(self, "code")
 
     @code.setter
-    def code(self, value: Optional[_builtins.str]):
+    def code(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "code", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> Optional[_builtins.str]:
+    def name(self) -> pulumi.Input[Optional[_builtins.str]]:
         """
         City name identifying the location of the monitor.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: Optional[_builtins.str]):
+    def name(self, value: pulumi.Input[Optional[_builtins.str]]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def subnets(self) -> Optional[Sequence[_builtins.str]]:
+    def subnets(self) -> pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]:
         """
         A list of IPv4 and IPv6 subnets the monitor sources requests from.
         """
         return pulumi.get(self, "subnets")
 
     @subnets.setter
-    def subnets(self, value: Optional[Sequence[_builtins.str]]):
+    def subnets(self, value: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]]):
         pulumi.set(self, "subnets", value)
 
 
